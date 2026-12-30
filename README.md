@@ -30,7 +30,10 @@ Select **Quick tour** for a walkthrough or **Filipino** for translated controls 
 ```csv
 url,utm_source,utm_medium,utm_campaign,utm_content,utm_term,utm_id
 https://example.org/shop,google,cpc,spring_launch,banner,shoes,123
+https://example.org/shop,google,cpc,"Café, launch",poster,shoes,456
 ```
+
+Save the example as UTF-8 and import it in **Bulk CSV** with **Naming** set to **Original**. The quotes keep the comma inside the campaign name. Choose **Export results**, then paste the second `campaign_url` into **Validate**. Look for `utm_campaign = Café, launch` and `utm_content = poster` in the decoded fields. The second line confirms the next column stayed intact.
 
 **Templates** saves the current form and naming preference. **History** keeps up to 50 recent links copied or downloaded from the builder. Disable history or remove entries in that tab. Bulk files are not stored. Templates and history live in browser local storage, shared by pages on the same origin. Avoid entering credentials or sensitive links. QR generation and CSV processing happen locally.
 
